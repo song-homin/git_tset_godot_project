@@ -6,7 +6,10 @@
 [node name="Test" type="Node3D" unique_id=936806834]
 
 [node name="Prop_Banana" parent="." unique_id=480899101 instance=ExtResource("1_8uh7m")]
-transform = Transform3D(0.8660254, 0.49999994, 0.00025307274, -0.5, 0.86602527, 0.00043833483, -1.7347234e-18, -0.0005061455, 0.9999999, 0.074040495, 1.7994573e-12, 0.00057315826)
+transform = Transform3D(0.06730139, 0.99773264, 0.0002530727, -0.9977326, 0.067301326, 0.0004383349, 0.0004203088, -0.00028199947, 0.9999999, 0.074040495, 1.7994573e-12, 0.00057315826)
+
+[node name="Prop_Banana2" parent="Prop_Banana" unique_id=1906478058 instance=ExtResource("1_8uh7m")]
+transform = Transform3D(0.06730139, 0.99773264, 0.0002530727, -0.9977326, 0.067301326, 0.0004383349, 0.0004203088, -0.00028199947, 0.9999999, 0.074040495, 1.7994573e-12, 0.00057315826)
 
 [node name="Node3D" parent="." unique_id=347313633 instance=ExtResource("2_6uqi0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05995798, 1.7724089e-08, -0.50149107)
